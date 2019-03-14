@@ -9,12 +9,15 @@
 
 ## Contentful
 [Scripting Migrations](https://www.contentful.com/developers/docs/tutorials/general/scripting-migrations/)
+
 [Migrations CLI](https://www.contentful.com/blog/2017/09/18/using-the-contentful-migration-cli/)
+
 [Dynamic Microcopy](https://www.contentful.com/r/knowledgebase/dynamic-microcopy/)
 
 ## VS Code
 
 ## MISC
 [Screen Sizes](http://screensiz.es/monitor)
+
 [Social Share Link Generator](http://www.sharelinkgenerator.com/)
 
