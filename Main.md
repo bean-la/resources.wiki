@@ -16,7 +16,7 @@
 
 ## VS Code
 
-## MISC
+## Misc
 [Screen Sizes](http://screensiz.es/monitor)
 
 [Social Share Link Generator](http://www.sharelinkgenerator.com/)
