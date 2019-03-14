@@ -2,6 +2,7 @@
 
 ## CSS / SASS
 [Sass - Extend vs Mixin](https://csswizardry.com/2014/11/when-to-use-extend-when-to-use-a-mixin/)
+
 [Flex Bugs](https://github.com/philipwalton/flexbugs)
 
 ## Vue
