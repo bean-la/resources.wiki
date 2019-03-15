@@ -16,6 +16,9 @@
 
 [Dynamic Microcopy](https://www.contentful.com/r/knowledgebase/dynamic-microcopy/)
 
+## Headless CMS
+[Cockpit](https://getcockpit.com/)
+
 ## VS Code
 
 ## Misc
