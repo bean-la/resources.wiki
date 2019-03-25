@@ -26,3 +26,5 @@
 
 [Social Share Link Generator](http://www.sharelinkgenerator.com/)
 
+[Dev tools tips](https://umaar.com/dev-tips/)
+
