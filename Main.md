@@ -6,6 +6,7 @@
 [Flex Bugs](https://github.com/philipwalton/flexbugs)
 
 ## Vue
+[Carousel](https://baianat.github.io/hooper/)
 
 ## Vanilla Js
 
