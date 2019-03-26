@@ -7,9 +7,10 @@
 
 ## Vue
 [Carousel](https://baianat.github.io/hooper/)
+[Vue Awesome Swiper](https://surmon-china.github.io/vue-awesome-swiper/)
 
 ## Nuxt
-[nuxt-device-detect](https://www.npmjs.com/package/nuxt-device-detect)
+[Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)
 
 ## Vanilla Js
 
