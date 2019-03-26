@@ -8,6 +8,9 @@
 ## Vue
 [Carousel](https://baianat.github.io/hooper/)
 
+## Nuxt
+[nuxt-device-detect](https://www.npmjs.com/package/nuxt-device-detect)
+
 ## Vanilla Js
 
 ## Contentful
