@@ -1,6 +1,6 @@
 # BEAN TEAM RESOURCES
 
-# Contentful js Guides
+## Contentful js Guides
 [Integrate Contentful with Vue and Nuxt](https://www.contentful.com/developers/docs/javascript/tutorials/integrate-contentful-with-vue-and-nuxt/)  
 [Using the Sync API with js](https://www.contentful.com/developers/docs/javascript/tutorials/using-the-sync-api-with-js/)  
 [CDA Synchronization Reference](https://www.contentful.com/developers/docs/references/content-delivery-api/#/reference/synchronization)  
