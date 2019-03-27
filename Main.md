@@ -1,7 +1,7 @@
 # BEAN TEAM RESOURCES
 
 # Contentful js Guides
-https://www.contentful.com/developers/docs/javascript/tutorials/integrate-contentful-with-vue-and-nuxt/
+https://www.contentful.com/developers/docs/javascript/tutorials/integrate-contentful-with-vue-and-nuxt/  
 https://www.contentful.com/developers/docs/javascript/tutorials/using-the-sync-api-with-js/
 
 ## CSS / SASS
