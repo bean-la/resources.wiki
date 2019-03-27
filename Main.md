@@ -1,8 +1,9 @@
 # BEAN TEAM RESOURCES
 
 # Contentful js Guides
-https://www.contentful.com/developers/docs/javascript/tutorials/integrate-contentful-with-vue-and-nuxt/  
-https://www.contentful.com/developers/docs/javascript/tutorials/using-the-sync-api-with-js/
+[Integrate Contentful with Vue and Nuxt](https://www.contentful.com/developers/docs/javascript/tutorials/integrate-contentful-with-vue-and-nuxt/)  
+[Using the Sync API with js](https://www.contentful.com/developers/docs/javascript/tutorials/using-the-sync-api-with-js/)  
+[CDA Synchronization Reference](https://www.contentful.com/developers/docs/references/content-delivery-api/#/reference/synchronization)  
 
 ## CSS / SASS
 [Sass - Extend vs Mixin](https://csswizardry.com/2014/11/when-to-use-extend-when-to-use-a-mixin/)
