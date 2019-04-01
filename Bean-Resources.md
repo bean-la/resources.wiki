@@ -17,6 +17,7 @@
 
 ## Nuxt
 [Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)
+[Nuxt + Vuex](https://itnext.io/efficiently-understanding-and-using-nuxt-vuex-7905eb8858d6)
 
 ## Vanilla Js
 
