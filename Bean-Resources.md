@@ -8,7 +8,7 @@
 
 [Flex Bugs](https://github.com/philipwalton/flexbugs)
 
-[CSS Grid Garden]https://cssgridgarden.com/
+[CSS Grid Garden](https://cssgridgarden.com/)
 
 ## Vue
 [Hooper Carousel](https://baianat.github.io/hooper/)
