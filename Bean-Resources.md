@@ -4,29 +4,25 @@
 [CDA Synchronization Reference](https://www.contentful.com/developers/docs/references/content-delivery-api/#/reference/synchronization)  
 
 ## CSS / SASS
-[Sass - Extend vs Mixin](https://csswizardry.com/2014/11/when-to-use-extend-when-to-use-a-mixin/)
-
-[Flex Bugs](https://github.com/philipwalton/flexbugs)
-
-[CSS Grid Garden](https://cssgridgarden.com/)
+[Sass - Extend vs Mixin](https://csswizardry.com/2014/11/when-to-use-extend-when-to-use-a-mixin/)  
+[Flex Bugs](https://github.com/philipwalton/flexbugs)  
+[CSS Grid Garden](https://cssgridgarden.com/)  
 
 ## Vue
-[Hooper Carousel](https://baianat.github.io/hooper/)
-
-[Vue Awesome Swiper](https://surmon-china.github.io/vue-awesome-swiper/)
+[Hooper Carousel](https://baianat.github.io/hooper/)  
+[Vue Awesome Swiper](https://surmon-china.github.io/vue-awesome-swiper/)  
 
 ## Nuxt
 [Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)  
-[Nuxt + Vuex](https://itnext.io/efficiently-understanding-and-using-nuxt-vuex-7905eb8858d6)
+[Nuxt + Vuex](https://itnext.io/efficiently-understanding-and-using-nuxt-vuex-7905eb8858d6)  
+[Nuxt Cheat Sheet](https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf)
 
 ## Vanilla Js
 
 ## Contentful
-[Scripting Migrations](https://www.contentful.com/developers/docs/tutorials/general/scripting-migrations/)
-
-[Migrations Repo ReadMe](https://github.com/contentful/contentful-migration)
-
-[Dynamic Microcopy](https://www.contentful.com/r/knowledgebase/dynamic-microcopy/)
+[Scripting Migrations](https://www.contentful.com/developers/docs/tutorials/general/scripting-migrations/)  
+[Migrations Repo ReadMe](https://github.com/contentful/contentful-migration)  
+[Dynamic Microcopy](https://www.contentful.com/r/knowledgebase/dynamic-microcopy/)  
 
 ## Headless CMS
 [Cockpit](https://getcockpit.com/)
@@ -34,11 +30,9 @@
 ## VS Code
 
 ## Misc
-[Screen Sizes](http://screensiz.es/monitor)
-
-[Social Share Link Generator](http://www.sharelinkgenerator.com/)
-
-[Dev tools tips](https://umaar.com/dev-tips/)
+[Screen Sizes](http://screensiz.es/monitor)  
+[Social Share Link Generator](http://www.sharelinkgenerator.com/)  
+[Dev tools tips](https://umaar.com/dev-tips/)  
 
 ## Accessibility
 [Accessibility (a11y) visualization tool](https://github.com/Khan/tota11y)
