@@ -10,6 +10,7 @@ https://github.com/jugglingthebits/contentful-clean-space
 [Flex Bugs](https://github.com/philipwalton/flexbugs)  
 [CSS Grid Garden](https://cssgridgarden.com/)  
 [Responsive Images](https://learnedia.com/responsive-images-srcset-attribute-picture-element/)
+[Non-Inline Svg Masking Trick](https://codepen.io/chriscoyier/pen/bJXRwq?editors=0110)
 
 ## Vue
 [Hooper Carousel](https://baianat.github.io/hooper/)  
