@@ -39,6 +39,7 @@ https://github.com/jugglingthebits/contentful-clean-space
 [Screen Sizes](http://screensiz.es/monitor)  
 [Social Share Link Generator](http://www.sharelinkgenerator.com/)  
 [Dev tools tips](https://umaar.com/dev-tips/)  
+[Cloudinary - Image host with sizing/transformation API](https://cloudinary.com/)
 
 ## Accessibility
 [Accessibility (a11y) visualization tool](https://github.com/Khan/tota11y)
