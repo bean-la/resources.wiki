@@ -14,9 +14,9 @@ https://github.com/jugglingthebits/contentful-clean-space
 
 ## Vue
 [Hooper Carousel](https://baianat.github.io/hooper/)  
-[Vue Awesome Swiper](https://surmon-china.github.io/vue-awesome-swiper/)
-
-[Vue Lazyload](https://github.com/hilongjw/vue-lazyload)
+[Vue Awesome Swiper](https://surmon-china.github.io/vue-awesome-swiper/) 
+[Vue Lazyload](https://github.com/hilongjw/vue-lazyload) 
+[Vue Line Clamp - Multiline ellipsis](https://www.npmjs.com/package/vue-line-clamp) 
 
 ## Nuxt
 [Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)  
