@@ -11,6 +11,8 @@ https://github.com/jugglingthebits/contentful-clean-space
 [CSS Grid Garden](https://cssgridgarden.com/)  
 [Responsive Images](https://learnedia.com/responsive-images-srcset-attribute-picture-element/)
 [Non-Inline Svg Masking Trick](https://codepen.io/chriscoyier/pen/bJXRwq?editors=0110)
+[gridbyexample.com](https://gridbyexample.com/examples/)  
+[AOS - animate on scroll library](http://michalsnik.github.io/aos/)  
 
 ## Vue
 [Hooper Carousel](https://baianat.github.io/hooper/)  
