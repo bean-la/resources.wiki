@@ -45,3 +45,6 @@ https://github.com/jugglingthebits/contentful-clean-space
 
 ## Accessibility
 [Accessibility (a11y) visualization tool](https://github.com/Khan/tota11y)
+
+## Shopify
+[Metafields chrome extension](https://chrome.google.com/webstore/detail/shopifyfd-dashboard-tool/lffljkleilfpjlmcdnoaghhcbnemelge)  
