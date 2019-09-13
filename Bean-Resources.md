@@ -21,14 +21,13 @@ https://github.com/jugglingthebits/contentful-clean-space
 [Vue Line Clamp - Multiline ellipsis](https://www.npmjs.com/package/vue-line-clamp) 
 [View File Agent](https://safrazik.github.io/vue-file-agent/)
 
-## Shopify
-[Section Themes REST Changelog](https://community.shopify.com/c/New-Online-Store-Design/Section-themes-REST-API-Changelog/td-p/538495)
-
 ## Nuxt
 [Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)  
 [Nuxt + Vuex](https://itnext.io/efficiently-understanding-and-using-nuxt-vuex-7905eb8858d6)  
 [Nuxt Cheat Sheet](https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf)
 
+## Netlify
+[FaunaDB Netlify add-on](https://www.netlify.com/blog/2019/09/10/announcing-the-faunadb-add-on-for-netlify/)
 
 ## Vanilla Js
 
@@ -53,3 +52,4 @@ https://github.com/jugglingthebits/contentful-clean-space
 
 ## Shopify
 [Metafields chrome extension](https://chrome.google.com/webstore/detail/shopifyfd-dashboard-tool/lffljkleilfpjlmcdnoaghhcbnemelge)  
+[Section Themes REST Changelog](https://community.shopify.com/c/New-Online-Store-Design/Section-themes-REST-API-Changelog/td-p/538495)
