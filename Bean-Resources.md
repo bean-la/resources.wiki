@@ -23,6 +23,7 @@ https://github.com/jugglingthebits/contentful-clean-space
 [Vue Line Clamp - Multiline ellipsis](https://www.npmjs.com/package/vue-line-clamp) 
 [View File Agent](https://safrazik.github.io/vue-file-agent/)
 [How to Make a Custom Select Component in Vue.js](https://qvault.io/2019/09/09/how-to-make-a-custom-select-component-in-vue-js/)
+[Vuex Pathify 1.4 now supports array access and path variables](https://www.reddit.com/r/vuejs/comments/d1ykhn/vuex_pathify_14_now_supports_array_access_and/)
 
 ## Nuxt
 [Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)  
