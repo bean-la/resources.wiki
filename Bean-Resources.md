@@ -19,11 +19,16 @@ https://github.com/jugglingthebits/contentful-clean-space
 [Vue Awesome Swiper](https://surmon-china.github.io/vue-awesome-swiper/)  
 [Vue Lazyload](https://github.com/hilongjw/vue-lazyload)  
 [Vue Line Clamp - Multiline ellipsis](https://www.npmjs.com/package/vue-line-clamp) 
+[View File Agent](https://safrazik.github.io/vue-file-agent/)
+
+## Shopify
+[Section Themes REST Changelog](https://community.shopify.com/c/New-Online-Store-Design/Section-themes-REST-API-Changelog/td-p/538495)
 
 ## Nuxt
 [Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)  
 [Nuxt + Vuex](https://itnext.io/efficiently-understanding-and-using-nuxt-vuex-7905eb8858d6)  
 [Nuxt Cheat Sheet](https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf)
+
 
 ## Vanilla Js
 
