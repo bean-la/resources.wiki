@@ -22,6 +22,7 @@ https://github.com/jugglingthebits/contentful-clean-space
 [Vue Lazyload](https://github.com/hilongjw/vue-lazyload)  
 [Vue Line Clamp - Multiline ellipsis](https://www.npmjs.com/package/vue-line-clamp) 
 [View File Agent](https://safrazik.github.io/vue-file-agent/)
+[How to Make a Custom Select Component in Vue.js](https://qvault.io/2019/09/09/how-to-make-a-custom-select-component-in-vue-js/)
 
 ## Nuxt
 [Nuxt Device Detect](https://www.npmjs.com/package/nuxt-device-detect)  
