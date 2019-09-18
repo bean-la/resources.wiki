@@ -31,7 +31,7 @@ Let's fill this in with _our_ default code guidelines
 
 ## Migrating Content from workpress into contentful 
 
-# Litners 
+# Linters 
 
 # Rails 
 ## Pulling local pg copy
