@@ -1,5 +1,8 @@
 [Svelt framework](https://svelte.dev/)
 
+## Figma
+[Figma Best Practices](https://www.figma.com/best-practices/)
+
 ## Contentful js Guides
 [Integrate Contentful with Vue and Nuxt](https://www.contentful.com/developers/docs/javascript/tutorials/integrate-contentful-with-vue-and-nuxt/)  
 [Using the Sync API with js](https://www.contentful.com/developers/docs/javascript/tutorials/using-the-sync-api-with-js/)  
